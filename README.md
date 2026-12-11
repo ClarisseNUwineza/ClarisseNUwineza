@@ -13,7 +13,6 @@ I am building hands-on skills through home labs and documented projects. This po
 
 📚 Currently studying: CompTIA Security+ (SY0-701)
 
-🔍 Currently focused on: GRC
 
 🛠️ Tools I work with: 
 ---
