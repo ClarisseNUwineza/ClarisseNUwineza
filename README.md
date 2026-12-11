@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi, I'm Clarisse N.Uwineza 👋
+*GRC* |*Cybersecurity Risk* |*Security Controls* |*Internal Controls* |*Audit Readiness* |*Governance* |*Project Delivery*
 
-<!--
-**ClarisseNUwineza/ClarisseNUwineza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ottawa, Canada
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/clarisse-nzabonimana-uwineza/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Professional Background*
+---
+PMP-certified professional with a background in finance and accounting, internal controls, project delivery and compliance. 
+My interests include cybersecurity governance, risk management, internal audit, control design, regulatory compliance, and organizational resilience.
+I am building hands-on skills through home labs and documented projects. This portfolio documents practical GRC exercises, risk assessment, control evaluations, governance frameworks, and cybersecurity case studies. 
+
+📚 Currently studying: CompTIA Security+ (SY0-701)
+
+🔍 Currently focused on: GRC
+
+🛠️ Tools I work with: 
+---
+📂 *Featured Projects*:
+
+Project 1 Name — one-line description
+
+Project 2 Name — one-line description
+
+Project 3 Name — one-line description
+
+📝 I write about what I learn: [link to blog if you have one]
+
+📬 Let's connect: [LinkedIn link]
